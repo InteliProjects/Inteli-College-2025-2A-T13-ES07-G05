@@ -1,0 +1,10 @@
+[run]
+branch = True
+source = app
+omit =
+    app/api/test_*.py
+
+[report]
+exclude_lines =
+    # pragma: no cover
+

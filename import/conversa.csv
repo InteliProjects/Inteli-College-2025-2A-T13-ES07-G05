@@ -1,0 +1,612 @@
+conversation,tone,resolution_status
+"Cliente: — Oi, boa tarde. Estou tentando usar o app desde ontem e o bendito não abre. É sempre a mesma tela de carregamento eterna.
+Agente: — Bom dia, senhor! Agradecemos pelo contato. Para que eu possa identificar o ocorrido, poderia confirmar seu nome completo e e-mail cadastrado, por gentileza?
+Cliente: — Tá bom, tá bom… Carlos Eduardo Mendes, carloseduardo.mendes@mail.com. Rápido, por favor.
+Agente: — Muito obrigado, Carlos. Percebi que você está com a versão 3.4.2; essa versão apresentou instabilidade ontem. Uma atualização para a 3.4.3 já está disponível.
+Cliente: — Atualização? Quanto tempo leva?
+Agente: — Em média dois minutos, dependendo da sua conexão.
+Cliente: — Dois minutos?! Meu 4G está uma lástima hoje. Não tem outro jeito?
+Agente: — Posso orientar uma limpeza de cache manual; leva cerca de trinta segundos.
+Cliente: — Qualquer coisa que acabe logo. Ensina aí.
+Agente: — Perfeito. Vá em Configurações > Aplicativos > NomeDoApp > Armazenamento > Limpar Cache. Depois force o encerramento e abra novamente.
+Cliente: — Pronto. Já posso ver a tela inicial… mas cadê meus favoritos? Sumiram!
+Agente: — Tranquilo, Carlos. Os favoritos são sincronizados na nuvem. Vou acionar a restauração automática. Em três segundos devem reaparecer.
+Cliente: — 1… 2… 3… voltaram! Ufa. Olha, desculpa a pressa, estava estressado. Valeu pela paciência, viu?
+Agente: — Sem problemas, Carlos. Estamos aqui para isso. Se surgir qualquer dúvida, estou à disposição. Tenha um excelente dia!","informal, impaciente, educado",problema resolvido
+"Cliente: — Por favor, é urgente! Minha assinatura premium simplesmente desapareceu!
+Agente: — Senhorita, meu nome é Rafael. Vamos resolver isso já. Poderia me passar o CPF da conta?
+Cliente: — 123456789-00. Olha, estou tentando manter a calma, mas pago religiosamente todo mês e não vou aceitar perder meus benefícios!
+Agente: — Entendo perfeitamente sua frustração. Vejo aqui que houve um erro de cobrança duplicada ontem e o sistema cancelou o plano por segurança.
+Cliente: — Cancelou? Sério? Então meu cartão foi cobrado duas vezes? Isso é inadmissível!
+Agente: — Sim, duas cobranças de R$ 49,90 foram processadas. Já solicitei o estorno das duas e reativei seu premium.
+Cliente: — Reativou? Quanto tempo até voltar tudo?
+Agente: — Já está valendo, senhorita. Os créditos voltaram no mesmo instante.
+Cliente: — Ah, que alívio… Mas e o dinheiro?
+Agente: — O estorno integral aparecerá na fatura do próximo mês. Posso enviar um comprovante agora no seu WhatsApp cadastrado?
+Cliente: — Sim, por favor. Meu número é o 21 98877-6655.
+Agente: — Enviado! E estou adicionando 30 dias grátis pelo transtorno.
+Cliente: — Nossa, muito obrigada! Já recebi aqui. Vocês foram rápidos, parabéns.
+Agente: — Disponha sempre, senhorita. Um ótimo resto de tarde!","Tom dominante da cliente: impaciente, educado",Problema resolvido
+"Cliente: — E aí, beleza? Oxe, meu cartão foi bloqueado aí no sistema de vocês, tá dando erro de pagamento.
+Agente: — Boa tarde! Pode me informar o CPF e o último dígito do cartão, por favor?
+Cliente: — 987654321-00 e termina em 4444. E vê logo, que tô sem paciência, viu?
+Agente: — Certo, senhor. Identifiquei aqui: o banco recusou por suspeita de fraude.
+Cliente: — Fraude? Quer dizer que vão me culpar por isso? Que absurdo!
+Agente: — Não se preocupe, já estou enviando um link seguro para você atualizar os dados do cartão.
+Cliente: — Link chegou, mas meu Wi-Fi caiu. Vou usar 3G, vai demorar?
+Agente: — Só uns 20 segundos.
+Cliente: — Já atualizei… agora funciona?
+Agente: — Confirmei! Cobrança passou e seu plano está liberado.
+Cliente: — Ah, tá… valeu. E desculpa o estresse, tava nervoso.
+Agente: — Compreendo; estamos sempre por aqui se precisar.","informal, impaciente",final feliz
+"Cliente: — Ei, boa noite! Não estou conseguindo alterar meu e-mail cadastrado, o sistema simplesmente não salva a mudança.
+Agente: — Boa noite, sr. Leonardo! Já tentei acessar aqui e o campo de segurança está pedindo a senha antiga.
+Cliente: — Ah, é... esqueci a porcaria da senha. Cadê o botão de recuperação?
+Agente: — Clique em “Esqueci minha senha”; você receberá um código no e-mail atual.
+Cliente: — Mas é justamente esse e-mail que quero trocar, ô céus!
+Agente: — Entendi. Vou desbloquear manualmente para você. Confirme seu CPF e data de nascimento.
+Cliente: — 456789123-77 e 12/05/1988. Rápido, tô no meio de uma reunião.
+Agente: — Pronto, liberei campo direto. Digite o novo e-mail: leonardo.silva@novaempresa.com.br.
+Cliente: — Confirmei, mas apareceu mensagem de erro em vermelho.
+Agente: — Espere uns 5 segundos; o cache do navegador está atrasando.
+Cliente: — Ainda nada! Que raiva, vou bater no teclado!
+Agente: — Respira fundo, Leonardo. Já forcei a sincronização do servidor. Atualize a página com F5.
+Cliente: — Ah, funcionou! Obrigado… desculpa o piti.
+Agente: — Tudo certo. Se precisar alterar a senha depois, estarei por aqui.","informal, impaciente, educado",Problema resolvido
+"Cliente: — Uhm, alô? Sinto que já liguei pra cá umas mil vezes, mas tá difícil, viu?
+Agente: — Bom dia, sou a Ana, pode falar!
+Cliente: — Oi, Ana… olha, meu login não entra de jeito nenhum, fica girando e cai. Já fiz de tudo: reinstalei, reiniciei, até rezei!
+Agente: — Já entendi seu drama, deixa eu olhar… Ah, encontrei: seu usuário foi migrado pra nova plataforma ontem, mas ficou sem senha provisória.
+Cliente: — Sem senha? Quer dizer que vocês mudaram tudo e não avisaram? Que beleza…
+Agente: — Realmente falhamos no aviso, desculpa mesmo. Vou gerar a senha temporária agora: é @NovaSenha2024!
+Cliente: — Tem ponto de exclamação? Isso é sacanagem, vou errar na hora de digitar…
+Agente: — Relaxa, já mandei por SMS também. Só digitar e depois troca por uma que você queira.
+Cliente: — Beleza, entrei! Mas cadê minha lista de anotações? Sumiu tudo!
+Agente: — Calma, estão ocultas por um filtro novo. Dá um clique no ícone de engrenagem ali em cima e marca “Mostrar arquivos legados”.
+Cliente: — Ah, caramba, voltaram. Ufa. Olha, Ana, não quis ser grosso, é que tô com dor de cabeça. Valeu pela força.
+Agente: — Imagina, estou aqui. Qualquer coisa chama de novo.","informal, impaciente, educado",problema resolvido
+"Cliente: — Oi, boa madrugada, não sei se vocês atendem 24h, mas é que o alarme de segurança da minha casa disparou no app de vocês e não consigo desativar.
+Agente: — Boa madrugada, senhor! Atendemos sim, pode ficar tranquilo. Qual o seu CPF para eu localizar o sistema de monitoramento?
+Cliente: — 111222333-44. Rápido, os vizinhos vão me matar de tanto barulho.
+Agente: — Perfeito, encontrei. O sensor da porta dos fundos acusou abertura brusca. O senhor confirma que está em casa agora?
+Cliente: — Claro que estou, meu Deus, não consigo nem sair de tanta vergonha.
+Agente: — Sem problemas. Já estou desativando o alarme remotamente.
+Cliente: — Ainda está tocando, moça!
+Agente: — Agora sim, demora mais uns 15 segundos por ser um comando de emergência.
+Cliente: — Ah, parou. Obrigado… mas por que o app não liberou o botão de desligar na minha tela?
+Agente: — O cache do app travou. Vou enviar um push pra limpar de uma vez.
+Cliente: — Chegou, confirmei. Valeu mesmo, de verdade. Tava quase fugindo de casa de pijama.
+Agente: — Imagina, estamos sempre por aqui. Boa noite e descanse!","informal, educado, impaciente",Problema resolvido
+"Cliente: — Opa, tudo certo? Seguinte, meu plano anual venceu ontem e vocês renovaram sem avisar. Quero cancelar e devolver meu dinheiro agora!
+Agente: — Boa tarde! Entendo sua preocupação. Para seguir com o reembolso, posso pedir seu e-mail cadastrado?
+Cliente: — É juliana.melo@mail.com. Quero o estorno completo no mesmo cartão, senão eu processo vocês.
+Agente: — Sem problemas, Juliana. Já identifiquei a transação. O estorno será processado em até 72h úteis.
+Cliente: — 72h?! Impossível, preciso do dinheiro hoje. Faça algo!
+Agente: — Infelizmente o prazo é do banco, mas posso acelerar para 48h marcando como urgente.
+Cliente: — 48h ainda é uma eternidade... Tá, mas me diga: meus dados vão continuar no sistema?
+Agente: — Vou solicitar a exclusão total. Em 24h seus dados são apagados permanentemente.
+Cliente: — Pelo menos isso... Mas se atrasar, eu entro em contato de novo.
+Agente: — Perfeito, Juliana. Enviei o protocolo 784512 no seu e-mail. Qualquer dúvida, estou à disposição!","impaciente, agressivo",problema resolvido
+"Cliente: — Oi, boa tarde. Preciso de ajuda urgente, meu pedido deu “endereço inválido” e já desmarquei três vezes o local.
+Agente: — Boa tarde, senhor! Compreendo a pressa. Poderia passar o CEP para eu verificar?
+Cliente: — 20541-110. Mas olha, tô atrasado pro trabalho, então sem enrolação, ok?
+Agente: — Perfeito. Identifiquei: o sistema está rejeitando por causa do complemento. Você digitou “Bloco 3”?
+Cliente: — Claro que sim! É um prédio comercial, sem número.
+Agente: — Entendi. Vou cadastrar “S/N” no campo número e “Bloco 3” no complemento. Confirma?
+Cliente: — Pode fazer, mas se demorar mais de 30 segundos eu cancelo tudo!
+Agente: — Pronto, endereço validado. Já liberei o envio expresso para chegar até às 20h.
+Cliente: — Sério? Ufa… obrigado. E desculpa o estresse, tô de TPM e sem café.
+Agente: — Sem crise, acontece! Fique com os dois frete grátis no cupom “CAFECOMPRAZER”.","impaciente, estressado, direto",problema resolvido
+"Cliente: — Ei, boa tarde! Olha, minha fatura veio triplicada esse mês. Tô sem entender nada.
+Agente: — Boa tarde, senhor! Meu nome é Marina. Posso confirmar apenas o CPF pra eu localizar a conta?
+Cliente: — 555666777-88. Vamo que vamo, tô no meio do almoço.
+Agente: — Certo, senhor. Vejo três cobranças de R$ 39,90. A segunda foi identificada como duplicata por falha no gateway.
+Cliente: — Falha? Então quero minha grana de volta na hora!
+Agente: — Entendo sua indignação. Já solicitei o estorno das duas cobranças extras. O prazo é de 24 a 48h.
+Cliente: — 48h é muito! Meu cartão já vai virar limão.
+Agente: — Posso gerar um crédito imediato de R$ 79,80 na sua carteira virtual pra usar em qualquer serviço nosso.
+Cliente: — Ah, já apareceu aqui! Massa, vou usar pra pagar a fatura do próximo mês.
+Agente: — Perfeito, já está aplicado. Desculpe o transtorno e aproveite seu almoço!","informal, impaciente",problema resolvido
+"Cliente: — Oi, boa tarde... ouvi dizer que vocês perderam os dados dos clientes, é verdade?
+Agente: — Boa tarde, senhor! Sou o Lucas, fique tranquilo. Houve sim uma instabilidade hoje cedo, mas nenhum dado foi perdido.
+Cliente: — Perdão, mas “instabilidade” não me tranquiliza. Meus recibos de 2022 sumiram da nuvem!
+Agente: — Entendo seu desconforto. Poderia me passar seu CPF e o e-mail para eu verificar?
+Cliente: — 555666777-88, e-mail é roberto.santos@empresa.br. E olha, estou tentando segurar a onda, mas se perdi esses arquivos, vai ter quebradeira...
+Agente: — Roberto, encontrei aqui. Os recibos estão ocultos devido a uma reindexação. Já estou desbloqueando.
+Cliente: — Sério? Em quanto tempo aparecem?
+Agente: — 30 segundos no máximo.
+Cliente: — Tá demorando... 1, 2, 3... pô, apareceu! Ufa.
+Agente: — Excelente! Como forma de desculpas, estou creditando 3 meses extras de armazenamento premium.
+Cliente: — Ah, agora sim! Valeu, Lucas... e desculpa o drama, é que fiquei nervoso.
+Agente: — Sem problema, Roberto. Estarei por aqui se precisar.","impaciente, educado",Problema resolvido
+"Cliente: — E aí, boa tarde... ouvi dizer que vocês resolvem tudo, então vamos ver se é verdade. Meu app congela no logo e não sai daí, já tentei desinstalar e nada.
+Agente: — Boa tarde! Sou a Clara, vou te ajudar. Qual é o seu CPF, por favor?
+Cliente: — É 654321987-00. E olha, não estou a fim de enrolação, beleza?
+Agente: — Perfeito, já localizei. Seu aparelho está rodando Android 8, certo? A versão mais recente exige pelo menos Android 10.
+Cliente: — Que isso, meu celular é de 2017 e funciona de boa. Vão me obrigar a trocar?
+Agente: — Não necessariamente. Posso ativar a versão “light” do app, compatível com Android 8. Leva 30 segundos.
+Cliente: — 30 segundos? Já estou até digitando. Faz logo, vai.
+Agente: — Pronto! Enviei um link por SMS. Instala essa versão e usa seus dados normais.
+Cliente: — Ah, entrou! Mas cadê a função de pagamento por aproximação?
+Agente: — Na versão light ela fica oculta. Ativa em: Perfil > Configurações > Exibir funções avançadas.
+Cliente: — Beleza, apareceu. Valeu... e desculpa o estresse, tava com pressa.","informal, impaciente",problema resolvido
+"Cliente: — Oi, boa tarde! Tô tentando comprar um curso na plataforma e a porcaria do cupom de desconto não entra. Já digitei umas vinte vezes, já copiei e colei, e nada!
+Agente: — Boa tarde! Me chamo Larissa, vou te ajudar já, viu? Qual é o código do cupom?
+Cliente: — É “VERAO2025”. Mas já expirou? Tá escrito que vale até hoje.
+Agente: — Código tá ativo sim. O sistema só aplica desconto se você estiver logado na mesma conta que recebeu o e-mail promocional. Pode confirmar o e-mail pra mim?
+Cliente: — Meu Deus, vai demorar mais isso? Tô no busão, internet de cinco rengas. E-mail é luana.costa@oldmail.com.
+Agente: — Entendi! O cupom foi enviado pra luana.costa@newmail.com. Por isso não pega.
+Cliente: — Ah, mano… fala sério. Troca pra mim aí!
+Agente: — Posso migrar o cupom pro seu e-mail antigo, só preciso que você valide o CPF: 987654321-00.
+Cliente: — É esse, mas o ônibus tá saindo da garagem, depois perco a promoção. Rápido!
+Agente: — Feito! Cupom já está vinculado. Só apertar o botão “Aplicar” na tela de pagamento.
+Cliente: — Clicado… caiu R$ 50,00! Valeu mesmo, Larissa. Desculpa o desespero, tava suando no ponto.
+Agente: — Imagina, Luana! Aproveita o curso. Se surgir qualquer coisa, estamos por aqui.","informal, impaciente","Problema resolvido – atendimento completo, final feliz"
+"Cliente: — Ó, me diga uma coisa, porque diabos o app de vocês tá me cobrando R$ 7,90 três vezes numa semana? É pra me deixar pobre?
+Agente: — Boa noite, senhor! Sinto muito pelo incômodo. Qual é o e-mail vinculado para eu localizar as cobranças?
+Cliente: — É o marcelo.vianna@email.com. E olha, tô sem paciência de papo, viu?
+Agente: — Entendi, Marcelo. Vejo aqui três assinaturas ativas: uma semanal, uma mensal e outra anual. O senhor contratou todas num período curto.
+Cliente: — Três assinaturas? Eu só queria testar uma vez! Isso é roubo descarado!
+Agente: — Com certeza não foi intencional. Vou cancelar as duas extras e solicitar reembolso total. O valor volta em até 5 dias úteis.
+Cliente: — Cinco dias? Meu cartão vence amanhã, cara!
+Agente: — Posso acionar o estorno imediato pelo banco parceiro; cai em até 30 minutos, mas preciso da senha de segurança do app.
+Cliente: — Tá, a senha é 2024@Vida. E se não cair, eu mando a polícia aí.
+Agente: — Senha confirmada. Estorno enviado. Recebeu a notificação do banco no celular?
+Cliente: — Sim, chegou! R$ 15,80 de volta. Valeu… e desculpa a bronca, tava com medo de ficar no vermelho.
+Agente: — Sem problemas, Marcelo. Estamos aqui 24h. Boa noite!","Tom dominante da cliente: **impaciente**, **agressivo**, **informal**.",Problema resolvido.
+"Cliente: — E aí, bom dia! Olha, acho que bugou tudo: o app diz que minha assinatura acabou, mas o boleto vence só semana que vem. Tô pagando certinho, pô!
+Agente: — Bom dia, senhor! Entendo sua indignação. Para eu verificar junto ao financeiro, pode fornecer o CPF da conta?
+Cliente: — 222333444-55. E vê logo, porque tô atrasado pro trabalho e de mau humor, hein!
+Agente: — Certo. Vejo aqui que o boleto está quitado; porém, ocorreu uma falha de sincronia entre o gateway e o nosso sistema. Já estou reativando manualmente.
+Cliente: — Rápido então, preciso ouvir minha playlist agora! Por que sempre acontece isso comigo?
+Agente: — Pronto, seu plano está ativo novamente. Recomendo aguardar 30 segundos e fechar o app para garantir a atualização.
+Cliente: — Humm, funcionou. Valeu, moço. E aceita uma sugestão? Arrumem esse sistema, tá osso!
+Agente: — Agradecemos o feedback, senhor. Estamos trabalhando para eliminar esse tipo de falha. Ótima jornada!","informal, impaciente",problema resolvido
+"Cliente: — Oi, boa tarde, tudo bem? Olha, meu filho fez uma compra dentro do jogo de vocês, foi sem querer, e já passaram 48 horas. Preciso do reembolso urgente, senão minha esposa vai matar os dois!
+Agente: — Boa tarde! Entendo perfeitamente, senhor. Para abrir a solicitação de estorno, preciso apenas do CPF da conta e do número do comprovante, por favor.
+Cliente: — CPF é 987654321-00… o comprovante eu não tenho aqui, tô na rua, olha que chatice!
+Agente: — Sem problemas, consigo localizar pela transação. Já encontrei: R$ 129,90, feita na noite de ontem. Como foi dentro de 48h, o cancelamento é automático.
+Cliente: — Automático? Então devolve quando?
+Agente: — O crédito já foi solicitado e cairá na fatura do cartão em até 2 ciclos. Enviarei um e-mail com o protocolo agora mesmo.
+Cliente: — Dois ciclos?! Pelo amor de Deus, vou ter que explicar isso pra casa… Tem como acelerar?
+Agente: — Posso marcar como “urgente” e cair na próxima fatura. Enviei o link para acompanhamento na hora.
+Cliente: — Ah, brigado, de verdade… agora é rezar pra ela entender. Valeu pela paciência.
+Agente: — Disponha, estarei aqui se precisar. Boa sorte, senhor!","educado, informal, impaciente",problema resolvido
+"Cliente: — Oi, boa noite! O aplicativo de vocês acabou de me cobrar duas vezes no cartão, e ainda por cima travou na hora da prova online da faculdade. Isso é um absurdo!
+Agente: — Boa noite! Meu nome é Larissa, entendo sua indignação. Para eu verificar essas cobranças, poderia me passar os quatro últimos dígitos do cartão utilizado?
+Cliente: — 9988. Olha, estou tentando manter a calma, mas perdi 15 minutos de prova porque o app congelou. Isso pode me custar a disciplina inteira!
+Agente: — Compreendo perfeitamente, senhor. Já localizei aqui: ocorreu uma falha no gateway de pagamento que gerou duplicidade. Já solicitei o estorno imediato de uma das cobranças.
+Cliente: — E quanto ao travamento? Vai acontecer de novo? Já desinstalei e instalei três vezes hoje!
+Agente: — Identifiquei que sua versão está desatualizada. A 5.6.8 corrige esse bug crítico. A atualização leva menos de 40 segundos.
+Cliente: — 40 segundos? Tá bom, mas se travar de novo vocês vão ouvir de mim! [Pausa] Pronto, atualizou. A prova vai continuar de onde parou?
+Agente: — Sim! Ativei o salvamento automático de progresso. Você pode retomar exatamente do ponto que parou.
+Cliente: — Ah, que alívio... Desculpa o tom antes, tava nervoso. Valeu mesmo!
+Agente: — Sem problemas, estou aqui. Boa sorte na prova!","impaciente, educado",Problema resolvido
+"Cliente: — Fala aí, meu chapa! Botei crédito de 20 reais na minha conta pré-paga e ainda tá zerada. Onde foi parar o meu dimdim?
+Agente: — Olá! Pra verificar, preciso do seu CPF e do número do chip, beleza?
+Cliente: — 555666777-88 e o chip é 21999887766. Rápido, tô esperando o busão e o 4G está pior que discada.
+Agente: — Tranquilo! Acabei de checar: o valor caiu, mas você ativou o pacote Turbo sem querer. Ele comeu os 20 reais.
+Cliente: — Turbo? Nem cliquei nisso, cara! Devolve meu dinheiro logo!
+Agente: — Relaxa, já cancelei o pacote e vou devolver os 20 reais em até 30 minutos. Vai voltar como saldo extra.
+Cliente: — 30 min é muito! Faz 5 minutos, por favor!
+Agente: — Posso acionar um crédito emergencial agora. Confirma seu e-mail?
+Cliente: — É lucas.moreira@mail.com. Já chegou o SMS, confirmei. Valeu, parceiro.","informal, impaciente",problema resolvido
+"Cliente: — Senhorita, boa tarde! Juro que não é pirraça, mas o app trava toda vez que tento abrir o extrato. Já desinstalei, liguei o celular de novo… nada!
+Agente: — Boa tarde, Sr. Paulo! Entendo sua irritação. Poderia me passar o CPF e o último acesso completo, por gentileza?
+Cliente: — 998877665-00. Ontem às 15h47, se isso serve de alguma coisa. E olha, meu ponto de ônibus já chegou e o app não abre!
+Agente: — Perfeito. Vi que seu aparelho está com espaço em disco abaixo de 300 MB; isso sufoca o app. Vamos limpar 50 MB agora?
+Cliente: — 50 MB? Só isso? Tá bom, mas faz depressa, por favor.
+Agente: — Abra Configurações > Armazenamento > Limpar Dados do App > Confirme. Pronto, 52 MB liberados.
+Cliente: — Tá funcionando! Mas cadê minha fatura de abril? Sumiu!
+Agente: — Ela está oculta por um filtro de datas. Toque em “Exibir todos os meses” no canto superior direito.
+Cliente: — Ah, apareceu! Só que agora o valor está em vermelho… devo algo?
+Agente: — Não, é apenas um destaque de vencimento. O pagamento consta em dia.
+Cliente: — Ufa, pensei que estava devendo. Valeu, senhorita, desculpa o desespero. Tô com pressa mesmo.
+Agente: — Disponha, Paulo. Bom passeio e conte conosco sempre!","informal, impaciente, educado",Problema resolvido
+"Cliente: — Ei, boa tarde! Olha, sem rodeios: minha fatura chegou DOBRADA esse mês. Eu pago sempre em dia, não tem cabimento.
+Agente: — Boa tarde, senhor! Lamento ouvir isso. Para que eu possa analisar, confirme seu CPF, por gentileza.
+Cliente: — 987654321-00. E olha, tô numa fila de banco, vai fazer hora se demorar.
+Agente: — Entendido. Já localizei: houve uma cobrança duplicada de R$ 29,90 referente ao upgrade “Armazenamento Extra”.
+Cliente: — Upgrade? Não autorizei nada!
+Agente: — Peço desculpas; parece que o botão “aceitar” foi acionado durante uma atualização. Cancelo imediatamente e estorno em até 48 h.
+Cliente: — 48 h? Não rola, eu preciso desse dinheiro hoje pra pagar o conserto do meu carro.
+Agente: — Compreendo. Vou abrir uma exceção e solicitar estorno expresso; o valor cairá na sua conta em 4 h.
+Cliente: — Quatro horas serve. E o plano fica como antes?
+Agente: — Exatamente, sem alterações nem perda de dados.
+Cliente: — Bacana… desculpa a pressa, tô estourado de nervos. Valeu.
+Agente: — Sem problemas, senhor. Envio o protocolo por SMS já. Tenha uma tarde mais leve!","impaciente, educado",Problema resolvido
+"Cliente: — Boa tarde! Tô tentando entrar no painel de revendedor e só aparece ""acesso não autorizado"". Já fiquei de fora de duas vendas por causa disso, cara!
+Agente: — Boa tarde, senhor! Compreendo sua urgência. Poderia, por favor, informar seu CNPJ e o e-mail cadastrado no portal?
+Cliente: — 12.345.678/0001-99, contato@techstore.com.br. E olha, tô com o cliente do lado esperando, então vamos ser ágeis, tá?
+Agente: — Perfeito, localizado. Ocorreu um bloqueio de segurança por tentativas erradas de login ontem à noite.
+Cliente: — Ontem? Mas eu nem tentei ontem! Isso é absurdo! Quem foi que acessou minha conta?
+Agente: — Calma, já estou verificando... Vejo aqui tentativas vindas de um IP em Manaus. O senhor estava por lá?
+Cliente: — Manaus? Estou em Curitiba, pelo amor de Deus! Isso é invasão! Quero isso resolvido AGORA!
+Agente: — Já desativei todos os acessos suspeitos e forcei uma nova senha. Enviei para contato@techstore.com.br.
+Cliente: — Tá, recebi... mas cadê minha lista de clientes? Tá vazia! Perdi tudo?
+Agente: — Não se preocupe, estou restaurando o backup de ontem. Em 30 segundos seus dados estarão de volta.
+Cliente: — Contando... 25, 26... apareceu! Ufa. E quanto ao invasor?
+Agente: — Já abri protocolo de segurança e enviaremos os logs para análise. Recomendo alterar suas senhas de e-mail também.
+Cliente: — Farei isso. Obrigado pela agilidade... desculpa a pressão, mas vocês entendem.
+Agente: — Compreendemos perfeitamente. Estaremos atentos. Qualquer suspeita, entre em contato imediatamente.","impaciente, agressivo",problema resolvido
+"Cliente: — Ei, boa tarde… ou melhor, boa tarde, né? O app de vocês tá me cobrando um plano que eu nunca assinei! Tá debitando R$ 39,90 todo mês no meu cartão e eu quero isso resolvido ontem!
+Agente: — Boa tarde, senhor! Lamento muito pelo transtorno. Para que eu possa localizar a cobrança, poderia me passar os quatro últimos dígitos do cartão e o CPF?
+Cliente: — Tá aqui: 9876 e 123456789-00. E olha, tô de saco cheio, viu? Já liguei pro banco, o pessoal disse que o débito vem do “AppSuperXYZ”, e eu nunca nem instalei essa coisa!
+Agente: — Entendido, senhor. Verificando… Encontrei uma assinatura ativa desde março/23. A nota fiscal foi enviada para o e-mail lucas.moreira@hotmail.com. Confere?
+Cliente: — Que nada! Meu e-mail é lucas.moreira@gmail.com, sem o “hot”! Alguém usou meus dados!
+Agente: — Perfeito, identificado. Trata-se de uma fraude. Cancelarei a assinatura imediatamente e solicito o reembolso total dos últimos 4 meses.
+Cliente: — Reembolso quanto tempo leva? Meu cartão está apertado!
+Agente: — Farei a solicitação como alta prioridade; o banco costuma estornar em até 48h úteis. Enviarei o protocolo para o seu e-mail correto agora.
+Cliente: — 48h ainda é muito… Tem como acelerar?
+Agente: — Infelizmente o prazo é do banco, mas posso enviar um comprovante de cancelamento para você usar como garantia com a operadora do cartão.
+Cliente: — Tá bom, manda logo. E como é que vão evitar que isso aconteça de novo?
+Agente: — Já estou incluindo seu CPF em nosso alerta interno de segurança; qualquer tentativa de novo cadastro será bloqueada. Você também receberá SMS toda vez que houver alteração.
+Cliente: — Espero que funcione, senão eu volto aqui. Valeu pela agilidade, moço.","impaciente, educado",Problema resolvido
+"Cliente: — Oi, boa tarde! Olha, tô passando raiva aqui: toda vez que tento gerar o boleto pra pagar, o PDF chega em branco. Já tentei em três navegadores diferentes!
+Agente: — Bom dia, sr. Ricardo! Lamento ouvir isso. Poderia, por gentileza, informar seu CPF para eu checar o histórico de geração?
+Cliente: — CPF 654987321-00. E olha, já perdi duas horas nisso, então por favor, sem enrolação.
+Agente: — Entendido, Ricardo. Identifiquei que há um caractere especial no endereço cadastrado que está corrompendo o layout do PDF. Vou corrigir isso em 5 segundos.
+Cliente: — 5 segundos? Tá bom, vou contar: 1, 2, 3… Perfeito, agora apareceu! Mas cadê o código de barras? Só tem linhas pretas tortas!
+Agente: — É o cache do seu Acrobat que não renderizou. Salve o arquivo no computador e abra com o navegador; ele abre normal.
+Cliente: — Funcionou, mas que trabalho… E a data de vencimento está errada, era pra ser dia 15!
+Agente: — Perfeita observação, Ricardo. Já estendemos automaticamente para o próximo dia útil, 17. Não haverá juros.
+Cliente: — Humpf… Tá, deixa quieto. Mas façam um favor: arrumem isso de uma vez, senão cancelo o serviço.
+Agente: — Combinado! Já lançamos a correção para sair na próxima atualização. Obrigado pela paciência e ótima tarde!","impaciente, agressivo",problema resolvido
+"Cliente: — Bom dia, é a terceira vez que tento cancelar esse plano família e vocês não desistem, né?
+Agente: — Bom dia, senhor! Meu nome é Amanda, vou resolver isso agora. Poderia confirmar o CPF da conta principal?
+Cliente: — 987654321-00. E olha, tô de saco cheio, se demorar eu ligo pro Procon.
+Agente: — Entendido. Identifiquei aqui que o plano está vinculado a três dependentes; é preciso desassocia-los antes.
+Cliente: — Qual o mistério? Cancela tudo de uma vez, pelo amor de Deus!
+Agente: — Lamento, mas preciso da autorização de cada titular. Posso enviar um link por SMS para todos confirmarem em até 15 minutos.
+Cliente: — 15 minutos? Tá louca? Meus filhos estão na escola, minha esposa numa reunião!
+Agente: — Senhor, sem isso o sistema bloqueia. Alternativamente, posso marcar um retorno automático para as 19h, quando todos estarão em casa.
+Cliente: — 19h eu tô no jogo do Flamengo, não rola!
+Agente: — Que tal 21h30?
+Cliente: — Humpf… vai. Mas se não resolver eu cancelo o cartão no banco, tá?
+Agente: — Anotado. Enviarei lembrete 10 minutos antes. Obrigada pela compreensão.","Tom dominante: impaciente, agressivo",atendimento incompleto
+"Cliente: — Olá, boa tarde! O aplicativo de vocês simplesmente sumiu com todos os meus tickets de viagem. Tô desesperado, viajo amanhã cedo!
+Agente: — Boa tarde, sr. Ricardo. Entendo a urgência. Para verificar, poderia confirmar seu CPF e o e-mail da reserva?
+Cliente: — 987654321-00 e ricardo.turista@mail.com. Meu voo é às 6h, preciso resolver isso já!
+Agente: — Perfeito, Ricardo. Vejo que os tickets foram arquivados automaticamente por falta de sincronização. Vou restaurar agora.
+Cliente: — Arquivados?! Como assim? Eu não fiz nada! Isso é culpa de vocês!
+Agente: — Compreendo sua frustração. Já reativei os tickets no aplicativo. Atualize a tela puxando para baixo.
+Cliente: — Ah, voltaram! Mas cadê o QR Code do embarque? Só aparece código de barras!
+Agente: — Para voos internacionais, o QR Code gera apenas 24h antes. Como seu voo é amanhã, aparecerá às 6h da manhã.
+Cliente: — Que absurdo! E se eu perder o voo por isso?
+Agente: — Garanto que não haverá problemas. Recomendo fazer check-in online às 6h, quando o QR liberar automaticamente.
+Cliente: — Tá bom... mas se algo der errado, vocês se responsabilizam?
+Agente: — Sim, Ricardo. Caso ocorra qualquer problema, temos protocolo de atendimento emergencial 24h. Você tem meu contato direto.
+Cliente: — Certo, vou confiar. Desculpa o nervosismo, é que é minha primeira viagem internacional.
+Agente: — Perfeitamente compreensível. Tenha uma ótima viagem e qualquer coisa estou à disposição!","impaciente, agressivo",problema resolvido
+"Cliente: — Boa noite, é o Marcelo. Minha fatura chegou triplicada e agora vocês me cobram juros, é isso mesmo?
+Agente: — Boa noite, Marcelo! Lamento muito. Qual o último dígito do seu CPF para eu localizar?
+Cliente: — 00. Rapaz, to nervoso, viu? Tô sem grana pra isso!
+Agente: — Já achei, Marcelo. Houve uma duplicação de fatura por um erro de sistema. Já cancelei as duas cobranças extras e os juros.
+Cliente: — Cancelou? Quando some da minha tela, então?
+Agente: — Em 24h o valor volta pro seu cartão. Você receberá um e-mail de confirmação em até 5 minutos.
+Cliente: — 24h ainda dá pra segurar… mas sem juros, certo?
+Agente: — Sem juros, sem multa, zerado. E ainda vou inserir um cupom de 10% de desconto na próxima cobrança.
+Cliente: — Ah, beleza. Foi mal o pavio curto, to só pilhado. Valeu!","impaciente, informal",problema resolvido
+"Cliente: — E aí, boa tarde. Escuta, meu app de vocês tá travando feito pedra no lamaçal. Já até xinguei o celular, olha que situação.
+Agente: — Boa tarde, sou a Marina, pode me dar o CPF pra eu ver o que está rolando?
+Cliente: — 555666777-88. E olha, tô de saco cheio, viu?
+Agente: — Entendi, vejo aqui que seu app está na versão 2.9.1, já está bem defasada.
+Cliente: — Ah, beleza, mas eu odeio atualizar, sempre dá erro. Tem outro jeito?
+Agente: — Posso fazer uma limpeza profunda de cache no servidor. Só preciso que você fique 30 segundinhos sem mexer no app.
+Cliente: — Trinta segundos eu aguento, mas se não funcionar eu juro que cancelo tudo.
+Agente: — Perfeito, já enviei o comando.
+Cliente: — Hm, parou de travar… mas agora apareceu um negócio pedindo pra eu criar uma senha nova. Que treta é essa?
+Agente: — É só uma medida extra de segurança depois da limpeza. Escolhe uma que você lembre, sem pressa.
+Cliente: — Tá, coloquei, mas se ela sumir de novo eu já aviso que vou ligar xingando.
+Agente: — Combinado! Se precisar, estou sempre por aqui. Tenha uma boa tarde!","informal, impaciente, agressivo",Problema resolvido
+"Cliente: — Oi, boa tarde! Olha, tô há três dias tentando entrar no app e ele fecha sozinho. Tá insuportável, viu?
+Agente: — Bom dia, senhor! Compreendo sua frustração. Poderia, por favor, verificar se está conectado à internet?
+Cliente: — Internet? Claro que sim! Tô no Wi-Fi da firma e tá voando.
+Agente: — Perfeito. Já vi aqui: seu app está na versão 2.9.8, que apresentou falhas críticas. Vamos atualizar?
+Cliente: — Atualizar de novo? Fiz isso semana passada!
+Agente: — Entendo, mas essa versão saiu ontem à noite. É rápido, prometo.
+Cliente: — Tá… mas sem enrolação, que meu chefe tá me olhando feio.
+Agente: — Feito! Agora vá em Configurações > App > NomeDoApp > Armazenamento > Limpar Dados e abra novamente.
+Cliente: — Pronto. Continua caindo!
+Agente: — Estranho… deixe-me fazer um teste remoto.
+Cliente: — Faz logo, por favor.
+Agente: — Encontrei! O cache do sistema Android está corrompido. Vou enviar um link para instalar um patch.
+Cliente: — Patch? Não vou ficar de teste aí, né?
+Agente: — É oficial, direto da Play Store. Só 2 MB.
+Cliente: — Ok, instalei. Agora funcionou. Valeu!
+Agente: — Ótimo! Se precisar de mais alguma coisa, estarei por aqui. Tenha uma ótima tarde!","impaciente, informal",problema resolvido
+"Cliente: — Boa tarde! Meu nome é Amanda, já estou há 20 minutos esperando alguém atender. O aplicativo simplesmente não conecta com a minha smartband, fica dando erro 0x42.
+Agente: — Boa tarde, Amanda! Meu nome é Diego. Desculpe a demora, vamos resolver isso rápido. Qual o modelo da smartband?
+Cliente: — É a FitPulse Pro 2. Já reiniciei o celular, já desinstalei, enfim, fiz de tudo.
+Agente: — Entendi. O erro 0x42 indica incompatibilidade de firmware. A última atualização da smartband foi há quanto tempo?
+Cliente: — Atualização? Nem lembro. Só quero que funcione, estou de mal humor, okay?
+Agente: — Tranquilo, vou te passar o passo a passo para atualizar via cabo USB. Leva uns 5 minutos no máximo.
+Cliente: — 5 minutos? Tá bom, mas se demorar mais eu desisto.
+Agente: — Prometo que não. Conecta o cabo na smartband e no PC, entra no site support.fitpulse.com/fw.
+Cliente: — Estou no site… agora?
+Agente: — Clique em “Atualizar dispositivo”. A barra vai até 100%.
+Cliente: — 87%… 100%. Pronto! Agora vou parear de novo… opa, conectou. Obrigada, Diego!
+Agente: — Que ótimo, Amanda! Se precisar de mais alguma coisa, estarei por aqui. Tenha uma tarde leve!","impaciente, educado",problema resolvido
+"Cliente: — Oi, bom dia! O aplicativo de vocês não para de mandar notificações falsas, tá me enlouquecendo.
+Agente: — Bom dia, senhor! Meu nome é Larissa. Poderia me informar o CPF da conta para eu checar?
+Cliente: — 554433221-00. Já desativei tudo nas configurações e mesmo assim toda hora aparece “novo login detectado”.
+Agente: — Entendi sua irritação, senhor. Vejo aqui que o token de segurança está renovando automaticamente a cada reinicialização do celular.
+Cliente: — Renovação? Isso é normal? Parece vírus!
+Agente: — É uma proteção, mas posso desativar. Confirme seu e-mail para enviar um código de autorização.
+Cliente: — É o marcelo.ribeiro@empresa.com.br. E logo que eu tô no trânsito, não quero perder ponto.
+Agente: — Código enviado! Digite 98214 no campo que aparecerá.
+Cliente: — Digitei… sumiu a notificação! Mas agora apareceu outra: “sessão expirada”. Chega, né?
+Agente: — Respira fundo, Marcelo. Vou forçar logout geral no servidor; assim você faz login uma vez e acabou.
+Cliente: — Já fez? Tá pedindo só senha de sempre.
+Agente: — Sim. Por favor, digite sua senha e marque “manter conectado”.
+Cliente: — Pronto, parou de vibrar. Ainda bem, tava quase jogando o celular fora. Valeu, moça.
+Agente: — Disponha, Marcelo. Se voltar a incomodar, chama a gente. Tenha uma ótima viagem!","impaciente, informal",Problema resolvido
+"Cliente: — Ei, boa tarde! O app de vocês tá me cobrando o plano triplicado na minha fatura. Isso não tá certo, né?
+Agente: — Boa tarde, senhor! Compreendo sua preocupação. Posso verificar o CPF cadastrado?
+Cliente: — 987654321-00. E olha, tô tentando não surtar, mas já liguei pro banco e eles mandaram resolver com vocês.
+Agente: — Perfeito, já localizei. Houve uma falha de duplicação de pedidos. Vou processar o reembolso das cobranças extras.
+Cliente: — Reembolso quando? Porque a fatura vence semana que vem e não vou pagar juros por culpa de vocês.
+Agente: — Entendo a pressa, senhor. Já solicitei o estorno prioritário. Em até 24h o valor volta pro cartão.
+Cliente: — 24h ainda assim pode ser tarde. Não tem como ser imediato?
+Agente: — Infelizmente o sistema bancário tem essa janela, mas posso gerar um comprovante provisório pra você usar se o banco questionar.
+Cliente: — Tá bom, manda por e-mail então. Ah, e me diga: isso vai acontecer de novo?
+Agente: — Não, senhor. Já ajustamos o sistema e estou adicionando 60 dias grátis como compensação.
+Cliente: — Só não quero mais dor de cabeça. Valeu pelo atendimento, foi rápido.","Informal, educado, impaciente",problema resolvido
+"Cliente: — Boa tarde, é a terceira vez que tento cancelar minha conta premium e vocês continuam me cobrando! Já cansei, quero resolver isso agora!
+Agente: — Boa tarde, senhor! Entendo sua frustração. Para prosseguir com o cancelamento definitivo, posso confirmar seu CPF?
+Cliente: — 987654321-00. E olha, não vou perder mais tempo, viu? Já perdi três horas nisso!
+Agente: — Perfeitamente, senhor. Verifico que há uma pendência de pagamento do mês passado que impede o cancelamento automático.
+Cliente: — Pendência? Como assim? Eu paguei tudo direitinho!
+Agente: — Vejo aqui que foi um erro de sistema que duplicou a cobrança. Já solicitei o estorno e liberei o cancelamento imediato.
+Cliente: — Estorno quando? E garante que não vou mais ser cobrado?
+Agente: — Estorno em até 24h úteis. O cancelamento já está processado - você receberá um e-mail de confirmação em 5 minutos.
+Cliente: — 5 minutos? Tá bom... Mas e meus dados? Vão ser apagados?
+Agente: — Conforme política LGPD, seus dados serão anonimizados em 30 dias. Posso acelerar para 7 dias se desejar.
+Cliente: — Faz isso então. E sem mais cobranças, certo?
+Agente: — Garantido, senhor. Já enviei a confirmação do cancelamento e do prazo para anonimização.","impaciente, educado",problema resolvido
+"Cliente: — Ei, boa tarde! Meu app tá desconectando sozinho toda hora, é um saco!
+Agente: — Boa tarde, senhor! Meu nome é Marcelo, pode me dizer o CPF para verificar?
+Cliente: — 765432198-00. Olha, já reiniciei o celular, reinstalei o app e nada, continua caindo toda hora.
+Agente: — Entendi, já localizei. Há um conflito com a economia de bateria do Android 13. Vou te passar um passo a passo rápido.
+Cliente: — Passa logo, tô no meio de uma corrida de app de entrega, perco dinheiro a cada queda.
+Agente: — Vá em Configurações > Bateria > Desempenho > Desative “Limitar atividade em segundo plano”.
+Cliente: — Pronto, fiz… deixa eu ver se aguenta… tá firme até agora, obrigado!
+Agente: — Ótimo! Se cair de novo, me chama. Boa sorte nas entregas!","Informal, impaciente",problema resolvido
+"Cliente: — Olá, boa noite. Já são 23h45, imagino que ainda atendam.
+Agente: — Boa noite, sim, estou aqui! Sou a Fernanda, pode falar.
+Cliente: — Olha, preciso muito da sua paciência. Minha conta foi hackeada, trocaram a senha e estão mandando mensagens horríveis pros meus contatos.
+Agente: — Entendo a gravidade. Poderia confirmar o CPF e o número de telefone vinculado à conta?
+Cliente: — 987654321-00 e (11) 9 9988-7766. Por favor, corre.
+Agente: — Certo, já bloqueei o acesso externo e forçado logout em todos os dispositivos.
+Cliente: — Ufa! E agora?
+Agente: — Vou enviar um código de verificação para o seu e-mail alternativo cadastrado.
+Cliente: — Não lembro qual era.
+Agente: — Então confirmo pelo seu RG: 21.567.890-SSP/SP.
+Cliente: — Isso.
+Agente: — Perfeito. Código enviado para o celular. Digite-o nos próximos 30 segundos.
+Cliente: — 9-8-7-6-5-4.
+Agente: — Senha redefinida. Para sua segurança, escolha uma nova senha com no mínimo 12 caracteres.
+Cliente: — Tá bom… pronto. E os prints que o hacker postou?
+Agente: — Já solicitei remoção imediata. Em até 2 horas saem do ar.
+Cliente: — Obrigado, Fernanda. Desculpa o drama, tava desesperado.
+Agente: — Tudo certo, estaremos de plantão. Qualquer coisa, chame.","educado, impaciente",problema resolvido
+"Cliente: — Oi, boa tarde! Me desculpa o tom, mas já estou irritado: minha fatura chegou com um valor triplicado! Isso é roubo descarado!
+Agente: — Boa tarde! Fico feliz que tenha entrado em contato, senhor! Meu nome é Larissa e vou resolver isso agora. Qual o CPF da conta?
+Cliente: — 987654321-00. Rápido, porque meu sangue está fervendo aqui!
+Agente: — Perfeito, já localizei. Aqui mostra que foram três cobranças de R$ 59,90 no mesmo dia. Isso ocorreu devido a uma falha de servidor no domingo.
+Cliente: — Falha de servidor? Quer dizer que vou pagar R$ 180 por erro de vocês? Nem pensar!
+Agente: — Absolutamente não, senhor! Já estou cancelando as duas cobranças extras e processando o estorno total. Tudo será resolvido em 24 horas.
+Cliente: — 24 horas? E enquanto isso meu cartão fica estourado? Isso é inaceitável!
+Agente: — Entendo sua frustração. Além do estorno, vou aplicar um crédito promocional de R$ 30 na sua conta como desculpa pelo transtorno. O valor já apareceu na sua tela?
+Cliente: — Apareceu sim... mas e se eu precisar usar o cartão antes disso?
+Agente: — Posso enviar um comprovante de cancelamento para seu e-mail agora mesmo. Você pode encaminhar ao banco e solicitar a liberação imediata do limite.
+Cliente: — Beleza, envia para carlos.menezes@provedor.com. E olha, desculpa o nervosismo... é que tive uma semana terrível.
+Agente: — Sem problemas, senhor Menezes! Compreendo perfeitamente. Já enviei o comprovante. Precisa de mais alguma coisa?
+Cliente: — Não, já ajudou demais. Valeu mesmo pela paciência!","Tom dominante: impaciente, agressivo, educado",problema resolvido
+"Cliente: — Oi, boa tarde… ou talvez não tão boa assim. Meu pedido chegou hoje, mas veio faltando metade dos itens. Tô passando raiva aqui!
+Agente: — Boa tarde, senhorita! Lamento muito pelo transtorno. Poderia me passar o número do pedido?
+Cliente: — #987654A. Olha, já abri a caixa três vezes achando que estava louca, mas não tá lá mesmo. E o pior: foi um presente!
+Agente: — Compreendo perfeitamente sua frustração. Já localizei aqui: houve um erro de separação no centro de distribuição. Vou abrir um protocolo de reposição imediata.
+Cliente: — Reposição? Quanto tempo até chegar? Preciso até sexta-feira, viu?
+Agente: — Consigo acelerar para entrega expressa em até 48h, sem custo. Posso enviar para o mesmo endereço?
+Cliente: — Tem que ser, não tem jeito. Mas e o presente que já veio? Já embrulhei, não dá pra desfazer…
+Agente: — Sem problemas. Os itens faltantes virão separadamente; pode manter o que já recebeu.
+Cliente: — Ufa! E me dá um desconto no próximo pedido? Tá difícil confiar depois dessa…
+Agente: — Claro! Já estou aplicando um cupom de 20% de desconto na sua conta, válido por 60 dias.
+Cliente: — Ah, que ótimo! Já até melhorou meu dia. Obrigada pela agilidade, de verdade.
+Agente: — Disponha, senhorita! Qualquer coisa, estarei por aqui.","informal, impaciente",problema resolvido
+"Cliente: — Ei, boa tarde! Olha, tô tentando fazer uma encomenda internacional pelo site e ele simplesmente não aceita meu CPF no campo do formulário. Já tentei com pontos, sem pontos, nada!
+Agente: — Boa tarde, senhor! Me chamo Camila, vou verificar isso já. Poderia confirmar seu CPF completo, por gentileza?
+Cliente: — 98765432100. Já digitei de tudo jeito e continua vermelho. Tô perdendo promoção relâmpago, viu?
+Agente: — Entendi. Estou vendo que o campo está validando como CNPJ por engano. Vou liberar a flag para CPF estrangeiro. Pode tentar de novo?
+Cliente: — Ainda não foi. Ah, que saco!
+Agente: — Perdão, agora sim corrigi. Atualize a página e preencha apenas números, sem pontuação.
+Cliente: — Entrou! Mas cadê a opção “entrega expressa”? Sumiu!
+Agente: — Já restabeleci, senhor. Deve aparecer em 5 segundos.
+Cliente: — Apareceu, mas o frete está mais caro do que o produto, tá de brincadeira?
+Agente: — Vejo que o sistema aplicou taxa de importação provisória. Posso aplicar cupom de isenção para você, só confirmar o e-mail de cadastro.
+Cliente: — É marcos.v@webmail.com. Rápido que o estoque acaba.
+Agente: — Cupom aplicado, frete zerado. Só concluir o pagamento.
+Cliente: — Ufa, deu certo! Valeuzão, Camila. Desculpa o desespero.
+Agente: — Imagina, Marcos. Aproveite a compra e qualquer dúvida estou por aqui!","informal, impaciente, educado",problema resolvido
+"Cliente: — Oi, boa tarde! Olha, tô quase surtando, viu? Cadê minha fatura digital? Não chegou no e-mail, não aparece no app, nada!
+Agente: — Boa tarde, senhor! Me chamo Amanda, vamos resolver. Poderia me passar o CPF da conta, por favor?
+Cliente: — É 987654321-00. E olha, tô sem paciência, minha esposa tá cobrando o boleto pra pagar hoje!
+Agente: — Entendido. Vi aqui que o e-mail cadastrado é carlos.santos@mail.com, mas está com erro de digitação.
+Cliente: — Erro? Como assim? Eu coloquei certo!
+Agente: — Tem um “s” a mais: “carlossantos”. Vou corrigir e reenviar agora.
+Cliente: — Tá, mas cadê o PDF? Ainda não chegou!
+Agente: — Enviei para o endereço correto. Confere a caixa de spam, por favor.
+Cliente: — Ah, lá está, vixe... desculpa, tava meio estressado.
+Agente: — Sem problemas, Carlos. Aproveite o resto do dia!","impaciente, estressado",Problema resolvido
+"Cliente: — Oi, boa tarde… ouvi dizer que vocês tem um setor que responde em libras por vídeo?
+Agente: — Boa tarde! Sim, temos, mas posso te ajudar por voz ou chat também. Qual seria sua dúvida?
+Cliente: — Bom, eu preciso cancelar um pedido que fiz cedo, mas meu celular está sem bateria e estou no notebook da firma, que não tem webcam.
+Agente: — Sem problemas. Me diga o número do pedido e o CPF que eu já cancelo.
+Cliente: — É o 98765-432, CPF 554433221-00. Rápido, porque o chefe volta em dez minutos e eu não posso ser pego nisso.
+Agente: — Entendido. Cancelamento efetuado. Você receberá o estorno integral em até 3 dias úteis.
+Cliente: — Três dias? Cara, preciso desse dinheiro hoje pra comprar o presente da minha filha!
+Agente: — Infelizmente o prazo é do banco, mas posso enviar o comprovante de cancelamento agora se quiser tentar um adiantamento na operadora do cartão.
+Cliente: — Manda, manda! Meu e-mail é marcos.ribeiro@empresa.com.br.
+Agente: — Pronto, enviado. Fiquei de olho: chegou na caixa de entrada.
+Cliente: — Valeu, chegou mesmo. Desculpa o desespero, é que se eu não pagar a parcela do micro-ondas hoje, minha esposa vai me matar.
+Agente: — Imagina, estarei aqui se precisar. Boa sorte na missão!","informal, impaciente",problema resolvido
+"Cliente: — Bom dia, por favor, me diga só uma coisa: por que diabos a minha fatura veio com um valor triplicado?
+Agente: — Bom dia, senhor! Meu nome é Larissa, posso confirmar seu nome e CPF para analisarmos essa cobrança?
+Cliente: — João Batista, CPF 987654321-00. E olha, eu não tenho paciência pra enrolação, viu? Já paguei certo o mês inteiro.
+Agente: — Entendi sua indignação, João. Verificando aqui, houve uma duplicação de taxa de instalação por falha interna.
+Cliente: — Duplicação? Isso é roubo descarado, Larissa! Eu quero esse dinheiro de volta agora!
+Agente: — Já estou solicitando o estorno integral. O valor será devolvido em até 2 faturas.
+Cliente: — Duas faturas? Vocês estão de brincadeira! Eu preciso desse dinheiro ontem!
+Agente: — Compreendo, João. Vou acionar o débito expresso: o crédito sai em 24h na conta.
+Cliente: — Vinte e quatro horas ainda é demais… mas beleza. E me garante que isso não vai se repetir?
+Agente: — Garanto. Além disso, estou zerando a próxima mensalidade pelo transtorno.
+Cliente: — Humpf… pelo menos isso. Tá, aceito. Mas se atrasar, eu ligo de novo e dessa vez sem educação.
+Agente: — Perfeitamente entendido, João. Fique tranquilo que o protocolo já foi gerado. Qualquer coisa, estarei aqui.","Impaciente, agressivo",problema resolvido
+"Cliente: — Ei, boa tarde! O app de vocês simplesmente não abre no meu celular novo, fica dando tela preta e fecha. Já reinstalei três vezes, é ridículo!
+Agente: — Boa tarde, senhor! Meu nome é Larissa. Para que eu possa analisar, poderia me informar o modelo do aparelho e a versão do sistema operacional?
+Cliente: — É um Galaxy S23, Android 14. E olha, tô com pressa, então vamos direto ao ponto.
+Agente: — Entendido! Já localizei aqui: o app não está compatível com uma atualização de segurança do Android 14 lançada semana passada.
+Cliente: — Incompatível? Então vou ter que trocar de celular por causa de vocês?
+Agente: — Nada disso! Já temos uma versão corrigida (3.5.1) em testes beta. Posso liberar pra você agora.
+Cliente: — Beta? Não quero ser cobaia, viu?
+Agente: — Tranquilo, é uma versão estável apenas com a correção dessa incompatibilidade. 95% dos usuários não tiveram problemas.
+Cliente: — Tá bom... mas se estragar meu celular vocês pagam!
+Agente: — Claro, temos garantia total. Já enviei o link para download. Instalação leva 30 segundos.
+Cliente: — Pronto, abriu! Mas cadê minhas configurações personalizadas?
+Agente: — Elas voltam automaticamente após login. Só confirmar seu CPF: 987654321-00?
+Cliente: — Isso mesmo. Ah, voltaram tudo! Muito obrigado, moça. Desculpa o estresse inicial.
+Agente: — Imagina, estamos sempre à disposição. Qualquer coisa é só chamar!","Tom dominante: impaciente, agressivo e educado",Problema resolvido
+"Cliente: — Boa tarde, já estou há vinte minutos esperando e não aguento mais: minha fatura chegou com um valor absurdo!
+Agente: — Boa tarde, senhorita! Meu nome é Diego, vou verificar imediatamente. Poderia me passar o CPF, por gentileza?
+Cliente: — 987654321-00. Rápido, porque tô quase explodindo!
+Agente: — Entendi a sua indignação. Acabei de abrir a fatura e há cobranças internacionais de jogos.
+Cliente: — Jogos? Nem tenho console, que história é essa?
+Agente: — Suspeito de uso indevido. Vou bloquear o cartão agora e abrir contestação.
+Cliente: — Bloqueia sim, mas quero meu dinheiro de volta hoje!
+Agente: — O prazo legal é de até 10 dias úteis, mas consigo priorizar para segunda-feira.
+Cliente: — Segunda ainda é longe, cara… faz alguma mágica aí!
+Agente: — Já estou subindo o protocolo como fraude confirmada; assim o banco credita provisoriamente em 24h.
+Cliente: — 24h dá pra engolir… e vou precisar de cartão provisório?
+Agente: — Sim, pode retirar na agência mais próxima com código 5599.
+Cliente: — Beleza, vou lá mais tarde. Valeu pela agilidade, tava quase surtando.
+Agente: — Disponha! Se surgir qualquer dúvida, estamos aqui.","impaciente, educado",problema resolvido
+"Cliente: — Oi, boa tarde. Olha, estou tentando cancelar um pedido que fiz há literalmente 2 minutos e a opção “Cancelar” não aparece. Por favor, me ajuda logo.
+Agente: — Boa tarde! Meu nome é Larissa, é um prazer. Para que eu possa interromper o processo, poderia me informar o número do pedido, por gentileza?
+Cliente: — Ah, claro, pera aí… 458219-BR. Rapidez, tá? Já estou com o dedo no botão de comprar outro concorrente.
+Agente: — Entendi! Vejo aqui que seu pedido ainda está em “Aguardando confirmação de pagamento”, então posso cancelar na hora. Já fiz a exclusão.
+Cliente: — Sério? Show! O dinheiro volta quando?
+Agente: — O estorno é automático na fatura do cartão; pode demorar até 1 dia útil, mas geralmente cai em 2 horas.
+Cliente: — Top! Mas e o cupom que usei, volta também?
+Agente: — Sim, o cupom será restituído com a mesma validade de antes.
+Cliente: — Beleza, obrigado. Tava preocupado que perdesse. Falou!",Tom dominante: impaciente e informal,problema resolvido
+"Cliente: — Oi, boa tarde! Meu nome é Fabrício, preciso de ajuda urgente, a impressora que comprei aí não imprime preto de jeito nenhum.
+Agente: — Boa tarde, Fabrício! Lamento ouvir isso. Para eu verificar a garantia, confirma o CPF da compra?
+Cliente: — 987654321-00. Olha, é pra ontem, viu? Tenho relatório pra entregar em 40 minutos!
+Agente: — Entendi a pressa. Já verifiquei: seu cartucho está com 95 % de tinta, mas o bico pode estar entupido.
+Cliente: — Entupido? Como assim? Não manjo de limpeza de bico, sou de finanças, não de manutenção!
+Agente: — Tranquilo, vou orientar passo a passo. Primeiro, desligue a impressora.
+Cliente: — Pronto, desliguei.
+Agente: — Segure o botão de ligar por 10 segundos com a tampa aberta; isso aciona a limpeza automática.
+Cliente: — Tá, fiz… agora liguei de novo. Continua falhando!
+Agente: — Então vou abrir ordem de troca expressa. Entregamos um cartucho extra em até 2 horas no seu endereço cadastrado.
+Cliente: — Dois horas? Ainda dá tempo! Confirma pra mim?
+Agente: — Confirmado, Fabrício. Enviei o código de rastreio no seu e-mail e SMS.
+Cliente: — Ufa, respirei. Obrigado, moço, salvou meu dia!
+Agente: — Disponha! Qualquer coisa, estamos por aqui.","impaciente, educado",final feliz
+"Cliente: — Oi, boa tarde. Parece que meu cupom de desconto não está sendo aceito na hora de fechar a assinatura.
+Agente: — Boa tarde, senhorita! Para eu analisar o cupom, poderia informar o código e o e-mail da conta?
+Cliente: — É ""VERAOPRATA15"" e meu e-mail é marianasilva@live.com. Mas olha, já tentei umas cinco vezes e nada!
+Agente: — Entendi, Mariana. Verificando… o cupom expirou ontem à meia-noite, infelizmente.
+Cliente: — Expirou? Que absurdo! Ainda tô vendo banner do site com ele! Isso é enganoso!
+Agente: — Realmente houve um atraso na remoção do banner; nossa equipe já foi acionada.
+Cliente: — Então quer dizer que perdi o desconto por culpa de vocês? Não aceito isso!
+Agente: — Não se preocupe, posso aplicar um cupom equivalente de 15 % manualmente agora.
+Cliente: — Rápido, porque vou perder o horário do busão.
+Agente: — Pronto, desconto aplicado: R$ 44,85 de desconto no plano anual.
+Cliente: — Ah, funcionou! Só que agora o pagamento via boleto está indisponível?
+Agente: — Confirmei: a opção boleto caiu por manutenção; volta em 30 min.
+Cliente: — Trinta minutos pra pagar? Tô com pressa, moça!
+Agente: — Posso gerar um link de pagamento por Pix no mesmo valor.
+Cliente: — Manda logo!
+Agente: — Link enviado para marianasilva@live.com. Validade de 15 minutos.
+Cliente: — Já paguei! Obrigada… e desculpa o nervosismo, tava atrasada.
+Agente: — Sem problemas, Mariana. Aproveite o plano e tenha uma ótima tarde!","impaciente, educado",Problema resolvido
+"Cliente: — E aí, bão? Meu cel novo não recebe o código de verificação via SMS, já tentei umas 15 vezes, tô quase arremessando o aparelho pela janela.
+Agente: — Boa tarde, Lucas! Respira fundo, vamos resolver isso rapidinho. Qual número está tentando receber o SMS?
+Cliente: — É o 11 98765-4321, mas não chega nada, mano. Já até rezei pro santo do chip!
+Agente: — Entendi. Sua linha parece ter bloqueio de spam ativado. Vou enviar por chamada de voz agora — atenda em até 30 segundos.
+Cliente: — Ah, já tocou! Código anotado. Mas cadê a opção pra digitar? Tá bugado esse layout.
+Agente: — Desce a tela até o final e clica em ""Inserir código manualmente"". Campo aparece em verdinho.
+Cliente: — Verde onde? Ah, achei! Porém diz ""código inválido"". Que raiva!
+Agente: — Tranquilo, deve ter expirado por demorar. Vou disparar novo SMS em 3… 2… 1…
+Cliente: — Chegou! Digitei e… tá logado! Ufa, quase tive um treco. Valeu pela paciência, tá?
+Agente: — Logo estamos aqui, Lucas. Aproveita e ativa a autenticação por app que evita essa dor de cabeça.","informal, impaciente",problema resolvido
+"Cliente: — Oi, tudo bem? Olha, o aplicativo tá pedindo pra eu fazer login de novo, mas eu não lembro nem o e-mail que usei.
+Agente: — Boa tarde, senhorita! Sem problemas, posso localizar pelo CPF ou telefone cadastrado. Qual prefere?
+Cliente: — Hm, meu CPF é 987654321-00.
+Agente: — Perfeito, encontrei. O acesso está vinculado ao e-mail lari.santos@mail.com.
+Cliente: — Nossa, esse e-mail eu não uso há séculos! Quero trocar pra lari.santos@novaempresa.com.br.
+Agente: — Posso alterar, mas preciso validar sua identidade primeiro. Qual foi o último pedido que você fez no app?
+Cliente: — Cara, não faço ideia… faz uns três meses que não compro nada.
+Agente: — Tudo bem. Posso enviar um código de segurança pro seu WhatsApp cadastrado 21 99988-7766?
+Cliente: — É esse mesmo. Manda logo, tô atrasada pro trabalho!
+Agente: — Enviado. Assim que você digitar o código de 6 dígitos, faço a troca na hora.
+Cliente: — 452891.
+Agente: — E-mail atualizado com sucesso. Agora, para finalizar, escolha uma nova senha com no mínimo 8 caracteres.
+Cliente: — Pode ser “lariss@123”?
+Agente: — Pode sim. Já está tudo certo.
+Cliente: — Ufa, valeu! E desculpa a pressa, tô correndo de bike e respirando fundo aqui.
+Agente: — Imagina, fica tranquila! Boa pedalada e um ótimo dia!","informal, impaciente",problema resolvido
+"Cliente: — Ei, boa tarde. O negócio é o seguinte: o app de vocês tá me cobrando a dobra do plano e minha fatura veio 89,90 ao invés dos 44,90 combinados.
+Agente: — Boa tarde, senhor! Me chamo Larissa, pode me passar o CPF e o último número do cartão que foi cobrado?
+Cliente: — CPF 765432198-00 e o cartão termina 6677. E olha, tô de saco cheio, já liguei duas vezes ontem e ninguém resolveu.
+Agente: — Entendi sua irritação, já localizei aqui. O valor extra foi gerado por um bug de duplicidade na migração de plano.
+Cliente: — Duplicidade é complicado, viu? Quero meu dinheiro de volta hoje e não papo de 48h.
+Agente: — Vou resolver de imediato. Já solicitei o estorno integral e, como cortesia, adicionei um mês grátis. O crédito de 89,90 cai em até 24h no mesmo cartão.
+Cliente: — 24h ainda dá pra engolir… mas se atrasar eu volto bravo.
+Agente: — Tranquilo, vou monitorar pessoalmente. Enviei o protocolo 987654 por SMS; qualquer coisa é só citar esse número.
+Cliente: — Beleza, vou ficar de olho. Valeu, Larissa.","Tom dominante: impaciente, educado",problema resolvido
+"Cliente: — Boa tarde, é a terceira vez que ligo, então vou direto: minha fatura veio com o dobro do valor do plano. Isso não é erro, é roubo!
+Agente: — Boa tarde, senhor. Meu nome é Camila e vou resolver isso já. Qual o CPF da conta?
+Cliente: — 987654321-00. E olha, estou no meio da rua, com 3% de bateria, então não enrola.
+Agente: — Entendido. Acabei de ver: cobrança duplicada por falha de sistema ontem. Já anulei a segunda cobrança.
+Cliente: — Anulou quando? No app continua lá!
+Agente: — O app demora até 10 minutos para sincronizar. Já enviei o comprovante de estorno para o seu e-mail cadastrado.
+Cliente: — E-mail? Não vou conseguir ver agora, tô no limite de dados! Manda por WhatsApp.
+Agente: — Perfeito, já enviei para o número final 9999. O estorno aparecerá na fatura em 24h.
+Cliente: — 24h serve. E meu plano vai continuar funcionando enquanto isso?
+Agente: — Sim, tudo normal. Como cortesia, adicionei 7 dias grátis pelo transtorno.
+Cliente: — Ah, beleza. Desculpa o tom, tava estourando o orçamento. Valeu!","Tom dominante: impaciente, agressivo, informal",problema resolvido
+"Cliente: — Bom dia, é a terceira ligação hoje, então vamos ser breves: meu pedido #987654 chegou ontem quebrado e eu quero a reposição IMEDIATA.
+Agente: — Bom dia, senhor! Me chamo Larissa, entendo sua urgência. Posso confirmar seu CPF e o item danificado?
+Cliente: — 009876543-21… é o fone de ouvido preto, o fio está cortado. Isso é inaceitável, já paguei frete caro!
+Agente: — Perfeito, já validado. Para seguir com a troca expressa, preciso de uma foto do defeito via WhatsApp.
+Cliente: — WhatsApp? Não tenho paciência pra isso, moça. Quero resolver por voz, é pedir demais?
+Agente: — Sem foto, a logística não autoriza, infelizmente. Posso abrir um código de postagem reversa gratuita, mas demora três dias úteis.
+Cliente: — Três dias? Complicou… Manda o link da foto, então.
+Agente: — Enviei no 21 99665-4433. Basta clicar, anexar a imagem e enviar.
+Cliente: — Já mandei. Agora?
+Agente: — Recebi. Pronto, protocolo gerado: #EX987654. O novo fone sai ainda hoje via motoboy.
+Cliente: — Hoje mesmo? Ufa… e o danificado?
+Agente: — O motoboy recolhe quando entregar o novo. Qualquer coisa, ligue no próprio número dele que chegará por SMS.
+Cliente: — Ótimo. E aceita minhas desculpas pelo tom, estava estourado.
+Agente: — Entendemos, senhor. Fique tranquilo, até logo!","Impaciente, educado",problema resolvido
+"Cliente: — Oi, boa tarde! Olha, tô tentando cancelar minha assinatura, mas o site não me deixa passar daquela tela de “verificação de segurança”. Já tentei umas dez vezes, é sempre a mesma porcaria!
+Agente: — Boa tarde! Meu nome é Marina, posso ajudar. Qual é o e-mail da conta, por favor?
+Cliente: — É rafaelfreitas@hotmail.com. Marina, sério, tô quase tacando o notebook pela janela, tá?
+Agente: — Entendo sua irritação, Rafael. Vi aqui que o seu navegador está bloqueando cookies de terceiros; por isso a verificação não avança.
+Cliente: — Eu não sei mexer nisso, ensina direto! E sem enrolar, por favor.
+Agente: — Lá no canto superior direito, clica nos três pontinhos, depois em “Configurações” > “Privacidade” > “Cookies e outros dados de sites” e ativa “Permitir todos os cookies”. Faz isso aí?
+Cliente: — Um minuto… já, já… pronto, atualizei. Continua travado!
+Agente: — Agora limpa o cache: Ctrl + Shift + Delete, marca só a opção “Imagens e arquivos em cache” e confirma.
+Cliente: — Tá limpo. Mas agora fala que minha senha está incorreta, cara, eu juro que tô digitando certo!
+Agente: — Calma. Vou redefinir sua senha por SMS. Qual é o celular cadastrado?
+Cliente: — 1198877-5566. Rápido, tô com pressa.
+Agente: — Código enviado. Digita 784921 na tela.
+Cliente: — Entrou! Mas apareceu “Erro 503”. Que diabo é isso?
+Agente: — É congestionamento momentâneo. F5 na página e tenta de novo.
+Cliente: — Funcionou! Agora apareceu o botão de cancelar. Clica e já era?
+Agente: — Clica em “Confirmar cancelamento”. Pronto, assinatura cancelada. Você receberá o comprovante no e-mail em até 5 minutos.
+Cliente: — Nossa, que saga… Obrigado, Marina. Desculpa o desespero, tava com o sangue nas ruas.
+Agente: — Tudo certo, Rafael! Se precisar de mais alguma coisa, tamo aqui.","informal, impaciente",problema resolvido

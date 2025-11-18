@@ -1,0 +1,8 @@
+pika==1.3.2
+python-dotenv>=1.0.0
+pymongo==4.6.2
+# Dependências pesadas (opcionais) para transcrição real Whisper.
+# Descomente se quiser rodar o modelo real dentro do consumer (requer build nativo e Torch):
+# openai-whisper==20231117
+# torch==2.2.2
+

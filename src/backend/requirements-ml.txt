@@ -1,0 +1,23 @@
+#############################################
+# Dependências adicionais de NLP / ML      #
+# Instalar APÓS o ambiente base estar ok.  #
+# Recomendação: usar Python 3.11 (ou 3.10).#
+#############################################
+
+# Núcleo científico
+numpy==1.26.4
+pandas==2.2.2
+scikit-learn==1.5.0
+
+# NLP
+spacy==3.7.4
+nltk==3.9.1
+transformers==4.44.2
+
+# Audio extra (opcional para feature engineering avançada)
+torchaudio>=2.0.0
+
+# Observação:
+# 1. Se encontrar erro de wheel em Python 3.13, volte para 3.11.
+# 2. Após instalar spaCy, se quiser modelos de língua:
+#    python -m spacy download pt_core_news_sm

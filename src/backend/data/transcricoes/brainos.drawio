@@ -1,0 +1,220 @@
+<mxfile>
+    <mxGraphModel>
+        <root>
+            <mxCell id="0" />
+            <mxCell id="1" parent="0" />
+            <mxCell id="2" value="Data Layer" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+                <mxGeometry x="100" y="600" width="800" height="100" as="geometry" />
+            </mxCell>
+            <mxCell id="3" value="SQL DB (PostgreSQL)" style="shape=cylinder;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+                <mxGeometry x="120" y="620" width="150" height="60" as="geometry" />
+            </mxCell>
+            <mxCell id="4" value="NoSQL DB (MongoDB)" style="shape=cylinder;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+                <mxGeometry x="300" y="620" width="150" height="60" as="geometry" />
+            </mxCell>
+            <mxCell id="5" value="Data Lake (BigQuery)" style="shape=cylinder;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+                <mxGeometry x="480" y="620" width="150" height="60" as="geometry" />
+            </mxCell>
+            <mxCell id="6" value="Sources: ERP, Zendesk API, WhatsApp API, Sensors, Suppliers" style="shape=cloud;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+                <mxGeometry x="660" y="620" width="200" height="60" as="geometry" />
+            </mxCell>
+            <mxCell id="7" value="Integration Layer" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+                <mxGeometry x="100" y="480" width="800" height="100" as="geometry" />
+            </mxCell>
+            <mxCell id="8" value="ETL (Airflow)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+                <mxGeometry x="120" y="500" width="150" height="60" as="geometry" />
+            </mxCell>
+            <mxCell id="9" value="Streaming (Kafka)" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+                <mxGeometry x="300" y="500" width="150" height="60" as="geometry" />
+            </mxCell>
+            <mxCell id="10" value="API Gateway (GraphQL)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+                <mxGeometry x="480" y="500" width="150" height="60" as="geometry" />
+            </mxCell>
+            <mxCell id="11" value="Service Mesh (Istio)" style="hexagon;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+                <mxGeometry x="660" y="500" width="150" height="60" as="geometry" />
+            </mxCell>
+            <mxCell id="12" edge="1" source="3" target="8" style="endArrow=classic;html=1;" parent="1">
+                <mxGeometry relative="1" as="geometry" />
+            </mxCell>
+            <mxCell id="13" edge="1" source="4" target="9" style="endArrow=classic;html=1;" parent="1">
+                <mxGeometry relative="1" as="geometry" />
+            </mxCell>
+            <mxCell id="14" edge="1" source="5" target="10" style="endArrow=classic;html=1;" parent="1">
+                <mxGeometry relative="1" as="geometry" />
+            </mxCell>
+            <mxCell id="15" edge="1" source="6" target="11" style="endArrow=classic;html=1;" parent="1">
+                <mxGeometry relative="1" as="geometry" />
+            </mxCell>
+            <mxCell id="12-label" value="Ingestion (Batch/Real-time)" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="12" vertex="1">
+                <mxGeometry x="-0.5" y="0" relative="1" as="geometry" />
+            </mxCell>
+            <mxCell id="16" value="Microservices Layer" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+                <mxGeometry x="100" y="360" width="800" height="100" as="geometry" />
+            </mxCell>
+            <mxCell id="17" value="WhatsApp Sales MS (n8n)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+                <mxGeometry x="120" y="380" width="150" height="60" as="geometry" />
+            </mxCell>
+            <mxCell id="18" value="Planogram Compliance MS (YOLO/CV)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+                <mxGeometry x="300" y="380" width="200" height="60" as="geometry" />
+            </mxCell>
+            <mxCell id="19" value="Customer Service Quality MS (NLP/BERT)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+                <mxGeometry x="520" y="380" width="200" height="60" as="geometry" />
+            </mxCell>
+            <mxCell id="20" value="Extensible MS (e.g., Supply Chain)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+                <mxGeometry x="740" y="380" width="150" height="60" as="geometry" />
+            </mxCell>
+            <mxCell id="21" value="Orchestration (Kubernetes)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+                <mxGeometry x="920" y="380" width="150" height="60" as="geometry" />
+            </mxCell>
+            <mxCell id="22" edge="1" source="21" target="17" style="dashed=1;endArrow=none;html=1;" value="Container Mgmt" parent="1">
+                <mxGeometry relative="1" as="geometry" />
+            </mxCell>
+            <mxCell id="23" edge="1" source="21" target="18" style="dashed=1;endArrow=none;html=1;" parent="1">
+                <mxGeometry relative="1" as="geometry" />
+            </mxCell>
+            <mxCell id="24" edge="1" source="21" target="19" style="dashed=1;endArrow=none;html=1;" parent="1">
+                <mxGeometry relative="1" as="geometry" />
+            </mxCell>
+            <mxCell id="25" edge="1" source="21" target="20" style="dashed=1;endArrow=none;html=1;" parent="1">
+                <mxGeometry relative="1" as="geometry" />
+            </mxCell>
+            <mxCell id="26" edge="1" source="8" target="17" style="endArrow=classic;html=1;" value="API Calls / Events" parent="1">
+                <mxGeometry relative="1" as="geometry" />
+            </mxCell>
+            <mxCell id="27" edge="1" source="9" target="18" style="endArrow=classic;html=1;" parent="1">
+                <mxGeometry relative="1" as="geometry" />
+            </mxCell>
+            <mxCell id="28" edge="1" source="10" target="19" style="endArrow=classic;html=1;" parent="1">
+                <mxGeometry relative="1" as="geometry" />
+            </mxCell>
+            <mxCell id="29" edge="1" source="11" target="20" style="endArrow=classic;html=1;" parent="1">
+                <mxGeometry relative="1" as="geometry" />
+            </mxCell>
+            <mxCell id="30" value="AI/ML Engine" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+                <mxGeometry x="100" y="240" width="800" height="100" as="geometry" />
+            </mxCell>
+            <mxCell id="31" value="Workflows (LangGraph)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+                <mxGeometry x="120" y="260" width="200" height="60" as="geometry" />
+            </mxCell>
+            <mxCell id="32" value="ML Models (TF/PyTorch)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+                <mxGeometry x="340" y="260" width="200" height="60" as="geometry" />
+            </mxCell>
+            <mxCell id="33" value="Automation (n8n)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+                <mxGeometry x="560" y="260" width="200" height="60" as="geometry" />
+            </mxCell>
+            <mxCell id="34" edge="1" source="17" target="31" style="endArrow=classic;html=1;" value="Data Processing / Inference" parent="1">
+                <mxGeometry relative="1" as="geometry" />
+            </mxCell>
+            <mxCell id="35" edge="1" source="18" target="32" style="endArrow=classic;html=1;" parent="1">
+                <mxGeometry relative="1" as="geometry" />
+            </mxCell>
+            <mxCell id="36" edge="1" source="19" target="33" style="endArrow=classic;html=1;" parent="1">
+                <mxGeometry relative="1" as="geometry" />
+            </mxCell>
+            <mxCell id="37" value="Insights/Aggregation Layer" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+                <mxGeometry x="100" y="120" width="800" height="100" as="geometry" />
+            </mxCell>
+            <mxCell id="38" value="Analytics &amp; Aggregation" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+                <mxGeometry x="300" y="140" width="200" height="60" as="geometry" />
+            </mxCell>
+            <mxCell id="39" value="Monitoring (Prometheus/Grafana)" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+                <mxGeometry x="120" y="140" width="150" height="60" as="geometry" />
+            </mxCell>
+            <mxCell id="40" edge="1" source="39" target="38" style="endArrow=classic;html=1;" value="Metrics" parent="1">
+                <mxGeometry relative="1" as="geometry" />
+            </mxCell>
+            <mxCell id="41" edge="1" source="31" target="38" style="endArrow=classic;html=1;" value="Insights Generation" parent="1">
+                <mxGeometry relative="1" as="geometry" />
+            </mxCell>
+            <mxCell id="42" edge="1" source="32" target="38" style="endArrow=classic;html=1;" parent="1">
+                <mxGeometry relative="1" as="geometry" />
+            </mxCell>
+            <mxCell id="43" edge="1" source="33" target="38" style="endArrow=classic;html=1;" parent="1">
+                <mxGeometry relative="1" as="geometry" />
+            </mxCell>
+            <mxCell id="44" value="Presentation Layer" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+                <mxGeometry x="100" y="0" width="800" height="100" as="geometry" />
+            </mxCell>
+            <mxCell id="45" value="Dashboards (Tableau/Power BI)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+                <mxGeometry x="300" y="20" width="200" height="60" as="geometry" />
+            </mxCell>
+            <mxCell id="46" value="Alerts &amp; Reports" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+                <mxGeometry x="520" y="20" width="150" height="60" as="geometry" />
+            </mxCell>
+            <mxCell id="47" edge="1" source="38" target="45" style="endArrow=classic;html=1;" value="Aggregated Outputs" parent="1">
+                <mxGeometry relative="1" as="geometry" />
+            </mxCell>
+            <mxCell id="48" edge="1" source="38" target="46" style="endArrow=classic;html=1;" parent="1">
+                <mxGeometry relative="1" as="geometry" />
+            </mxCell>
+            <mxCell id="49" value="Security: RBAC, Encryption, LGPD" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+                <mxGeometry x="950" y="100" width="200" height="80" as="geometry" />
+            </mxCell>
+            <mxCell id="50" value="HA: Multi-Region, Auto-Scaling, Circuit Breakers" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+                <mxGeometry x="950" y="200" width="200" height="80" as="geometry" />
+            </mxCell>
+            <mxCell id="51" edge="1" source="49" target="2" style="dashed=1;dotted=1;endArrow=none;html=1;" parent="1">
+                <mxGeometry relative="1" as="geometry" />
+            </mxCell>
+            <mxCell id="52" edge="1" source="49" target="7" style="dashed=1;dotted=1;endArrow=none;html=1;" parent="1">
+                <mxGeometry relative="1" as="geometry" />
+            </mxCell>
+            <mxCell id="53" edge="1" source="49" target="16" style="dashed=1;dotted=1;endArrow=none;html=1;" parent="1">
+                <mxGeometry relative="1" as="geometry" />
+            </mxCell>
+            <mxCell id="54" edge="1" source="49" target="30" style="dashed=1;dotted=1;endArrow=none;html=1;" parent="1">
+                <mxGeometry relative="1" as="geometry" />
+            </mxCell>
+            <mxCell id="55" edge="1" source="49" target="37" style="dashed=1;dotted=1;endArrow=none;html=1;" parent="1">
+                <mxGeometry relative="1" as="geometry" />
+            </mxCell>
+            <mxCell id="56" edge="1" source="49" target="44" style="dashed=1;dotted=1;endArrow=none;html=1;" parent="1">
+                <mxGeometry relative="1" as="geometry" />
+            </mxCell>
+            <mxCell id="57" edge="1" source="50" target="2" style="dashed=1;dotted=1;endArrow=none;html=1;" parent="1">
+                <mxGeometry relative="1" as="geometry" />
+            </mxCell>
+            <mxCell id="58" edge="1" source="50" target="7" style="dashed=1;dotted=1;endArrow=none;html=1;" parent="1">
+                <mxGeometry relative="1" as="geometry" />
+            </mxCell>
+            <mxCell id="59" edge="1" source="50" target="16" style="dashed=1;dotted=1;endArrow=none;html=1;" parent="1">
+                <mxGeometry relative="1" as="geometry" />
+            </mxCell>
+            <mxCell id="60" edge="1" source="50" target="30" style="dashed=1;dotted=1;endArrow=none;html=1;" parent="1">
+                <mxGeometry relative="1" as="geometry" />
+            </mxCell>
+            <mxCell id="61" edge="1" source="50" target="37" style="dashed=1;dotted=1;endArrow=none;html=1;" parent="1">
+                <mxGeometry relative="1" as="geometry" />
+            </mxCell>
+            <mxCell id="62" edge="1" source="50" target="44" style="dashed=1;dotted=1;endArrow=none;html=1;" parent="1">
+                <mxGeometry relative="1" as="geometry" />
+            </mxCell>
+            <mxCell id="63" edge="1" source="2" target="44" style="endArrow=classic;html=1;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" value="Data Flow: Ingest → Process → Insight" parent="1">
+                <mxGeometry relative="1" as="geometry">
+                    <Array as="points">
+                        <mxPoint x="50" y="650" />
+                        <mxPoint x="50" y="50" />
+                    </Array>
+                </mxGeometry>
+            </mxCell>
+            <mxCell id="64" edge="1" style="endArrow=classic;html=1;curved=1;" value="Actions/Updates" parent="1">
+                <mxGeometry relative="1" as="geometry">
+                    <mxPoint as="sourcePoint" x="900" y="50" />
+                    <mxPoint as="targetPoint" x="900" y="400" />
+                </mxGeometry>
+            </mxCell>
+            <mxCell id="65" edge="1" source="17" target="18" style="endArrow=classic;html=1;" value="Inter-MS Events (Kafka)" parent="1">
+                <mxGeometry relative="1" as="geometry" />
+            </mxCell>
+            <mxCell id="66" edge="1" source="18" target="19" style="endArrow=classic;html=1;" parent="1">
+                <mxGeometry relative="1" as="geometry" />
+            </mxCell>
+            <mxCell id="67" edge="1" source="19" target="20" style="endArrow=classic;html=1;" parent="1">
+                <mxGeometry relative="1" as="geometry" />
+            </mxCell>
+            <mxCell id="68" value="Cérebro Operacional Architecture" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=20;fontStyle=1" vertex="1" parent="1">
+                <mxGeometry x="300" y="-50" width="400" height="50" as="geometry" />
+            </mxCell>
+        </root>
+    </mxGraphModel>
+</mxfile>

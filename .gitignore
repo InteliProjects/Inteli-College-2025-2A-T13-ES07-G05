@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.env
+.venv/
+.env
+venv/
+ENV/
+.envrc
+.venv311/
+
+# FastAPI/uvicorn
+*.log
+
+# Docker
+/data/
+init-mongo/
+
+# VSCode
+.vscode/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Outros arquivos sensíveis
+*.sqlite3
+*.db
+
+# Testes
+.coverage
+htmlcov/
+
+# Node (se usar para frontend)
+node_modules/
+
+# Arquivos temporários
+*.swp
+*.swo
